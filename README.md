@@ -1,7 +1,6 @@
 # Privacy Policy for Talexa One
 
-**Effective Date:** [Insert Date]  
-**Last Updated:** [Insert Date]  
+**Effective Date:** 10.03.2026 
 
 ## 1. Introduction
 
